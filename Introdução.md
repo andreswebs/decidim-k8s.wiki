@@ -1,36 +1,36 @@
 Bem-vindo à Wiki do Projeto Decidim com Kubernetes e GitOps! Este documento serve como guia abrangente para implementar o Decidim usando Kubernetes e adotando a prática de GitOps com o auxílio do FluxCD.
 
-Objetivo do Projeto
+# Objetivo do Projeto
 
 O objetivo principal deste projeto é criar uma configuração eficiente para o Decidim utilizando o Kubernetes, seguindo uma estratégia GitOps. Vamos empregar o FluxCD para automatizar o gerenciamento de configurações e implantações.
 
-Estrutura da Documentação
+# Estrutura da Documentação
 
 Esta documentação está dividida em várias seções para facilitar a compreensão e a navegação. Cada seção aborda um passo específico no processo de implementação:
 
-1.Configuração Inicial com k3s
+# 1.Configuração Inicial com k3s
 
 * Guia passo a passo para instalar o k3s localmente.
 * Instruções sobre como testar diferentes configurações para o ambiente local.
 
-2.Dragonfly Operator com Helm Chart
+# 2.Dragonfly Operator com Helm Chart
 
 * Detalhes sobre a instalação do Dragonfly Operator usando a Helm chart.
 * Registro do progresso na Wiki relacionado ao Dragonfly Operator.
 
-3.StackGres Operator com Helm Chart
+# 3.StackGres Operator com Helm Chart
 
 * Passos para instalar o StackGres Operator com Helm.
 * Configuração do values.yaml específico para o StackGres.
 * Inclusão de configurações no repositório Git.
 
-4.GitOps com FluxCD
+# 4.GitOps com FluxCD
 
 * Configuração do FluxCD para automatizar o fluxo de trabalho GitOps.
 * Integração do Decidim com o FluxCD.
 * Verificação do GitOps em ação com alterações no repositório.
 
-Documentação do Progresso
+# Documentação do Progresso
 
 Para manter o registro do progresso, cada seção será continuamente atualizada com informações relevantes, screenshots e códigos pertinentes. Sinta-se à vontade para explorar cada seção conforme avançamos no projeto.
 
