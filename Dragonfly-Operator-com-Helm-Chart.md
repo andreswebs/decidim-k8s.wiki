@@ -52,5 +52,3 @@ Se necessário, explique como fazer configurações adicionais no Dragonfly Oper
 # 4. Próximos Passos
 
 O próximo passo é aplicar os mesmos princípios à instalação do StackGres Operator usando a Helm chart. Consulte a próxima seção para detalhes adicionais.
-
-Continue documentando cada passo, fornecendo exemplos de comandos, screenshots e considerações importantes. Isso garantirá que a equipe tenha uma referência detalhada para cada etapa do processo.
