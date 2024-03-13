@@ -12,6 +12,7 @@ Antes de começar a instalação do StackGres Operator, certifique-se de que o a
 Adicione o repositório Helm do StackGres:
 
 `helm repo add stackgres https://stackgres.github.io/charts/`
+
 `helm repo update`
 
 
