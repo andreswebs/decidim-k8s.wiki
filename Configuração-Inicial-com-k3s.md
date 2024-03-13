@@ -32,5 +32,3 @@ Ao longo do projeto, documente as configurações e experimentos realizados com 
 # 5. Próximos Passos
 
 Com o k3s configurado, o próximo passo é explorar a instalação do Dragonfly Operator usando a Helm chart. Consulte a próxima seção para mais detalhes.
-
-Continue documentando cada passo, fornecendo exemplos de comandos, screenshots e considerações importantes. Isso garantirá que a equipe tenha uma referência detalhada para cada etapa do processo.
