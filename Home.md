@@ -22,7 +22,6 @@ Esta documentação está dividida em várias seções para facilitar a compreen
 
 * Passos para instalar o StackGres Operator com Helm.
 * Configuração do values.yaml específico para o StackGres.
-* Inclusão de configurações no repositório Git.
 
 # 4.GitOps com FluxCD
 
