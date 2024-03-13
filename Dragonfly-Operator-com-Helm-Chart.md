@@ -1,6 +1,6 @@
 1. Instalação do Dragonfly Operator com Helm
 
-1.1 Pré-requisitos
+1.1  Pré-requisitos
 
   Antes de começar a instalação do Dragonfly Operator, verifique se o ambiente atende aos seguintes requisitos:
 
