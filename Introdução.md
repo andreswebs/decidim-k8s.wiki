@@ -1,5 +1,3 @@
-Introdução
-
 Bem-vindo à Wiki do Projeto Decidim com Kubernetes e GitOps! Este documento serve como guia abrangente para implementar o Decidim usando Kubernetes e adotando a prática de GitOps com o auxílio do FluxCD.
 
 Objetivo do Projeto
