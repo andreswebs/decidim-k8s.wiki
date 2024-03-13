@@ -1,6 +1,6 @@
 # 1. Instalação do k3s Localmente
 
-1.1 Instalação do k3s
+## 1.1 Instalação do k3s
 
 * Baixe e instale o k3s usando o seguinte comando:
 
@@ -8,7 +8,7 @@
 
 * Aguarde até que a instalação seja concluída. O k3s é projetado para ser leve, tornando o processo rápido.
 
-1.2 Verificação da Instalação
+## 1.2 Verificação da Instalação
 
 * Após a instalação, verifique se o cluster está em execução:
   
