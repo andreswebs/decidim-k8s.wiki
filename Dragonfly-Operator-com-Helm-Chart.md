@@ -51,7 +51,7 @@ Se necessário, explique como fazer configurações adicionais no Dragonfly Oper
 4. Recursos Adicionais
 
 - [Documentação Oficial do Dragonfly](https://www.dragonflydb.io/docs/getting-started/kubernetes-operator)
-- [Repositório Helm do Dragonfly](https://github.com/dragonflyoss/charts)
+- [Repositório Helm do Dragonfly](https://github.com/dragonflydb/dragonfly/pkgs/container/dragonfly%2Fhelm%2Fdragonfly)
 
 5. Próximos Passos
 
