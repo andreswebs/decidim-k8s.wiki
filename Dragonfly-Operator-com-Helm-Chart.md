@@ -1,13 +1,13 @@
 # 1. Instalação do Dragonfly Operator com Helm
 
-1.1  Pré-requisitos
+## 1.1  Pré-requisitos
 
   Antes de começar a instalação do Dragonfly Operator, verifique se o ambiente atende aos seguintes requisitos:
 
 - **kubectl configurado:** Garanta que o kubectl esteja configurado para interagir com o cluster k3s.
 
 
-1.2 Instalação do Dragonfly Operator
+## 1.2 Instalação do Dragonfly Operator
 
 * Adicione o repositório Helm do Dragonfly:
 
@@ -30,7 +30,7 @@
 
    Verifique se o número de réplicas é igual ao esperado.
 
-1.3 Verificação do Dragonfly Operator
+## 1.3 Verificação do Dragonfly Operator
 
 Após a instalação, verifique se o Dragonfly Operator está em execução corretamente:
 
