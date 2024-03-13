@@ -1,13 +1,6 @@
 1. Instalação do k3s Localmente
 
-1.1 Pré-requisitos
-
-Antes de começar, certifique-se de que o ambiente atenda aos seguintes requisitos:
-
-* Docker instalado: Instruções de instalação do Docker.
-* kubectl instalado: Instruções de instalação do kubectl.
-
-1.2 Instalação do k3s
+1.1 Instalação do k3s
 
 * Baixe e instale o k3s usando o seguinte comando:
 
@@ -15,7 +8,7 @@ Antes de começar, certifique-se de que o ambiente atenda aos seguintes requisit
 
 * Aguarde até que a instalação seja concluída. O k3s é projetado para ser leve, tornando o processo rápido.
 
-1.3 Verificação da Instalação
+1.2 Verificação da Instalação
 
 * Após a instalação, verifique se o cluster está em execução:
   
@@ -34,8 +27,7 @@ Ao longo do projeto, documente as configurações e experimentos realizados com 
 
 4. Recursos Adicionais
 
-* Documentação Oficial do k3s
-* K3s no GitHub
+* Documentação Oficial do k3s: https://docs.k3s.io/quick-start
 
 5. Próximos Passos
 
