@@ -61,5 +61,3 @@ helm install stackgres-operator stackgres/stackgres-operator -f path/to/stackgre
 # 4. Próximos Passos
 
 A próxima etapa é explorar a configuração do GitOps com o FluxCD. Consulte a próxima seção para mais detalhes.
-
-Continue documentando cada passo, fornecendo exemplos de comandos, screenshots e considerações importantes. Isso garantirá que a equipe tenha uma referência detalhada para cada etapa do processo.
