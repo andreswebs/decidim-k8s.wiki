@@ -58,7 +58,7 @@ helm install stackgres-operator stackgres/stackgres-operator -f path/to/stackgre
 - [Documentação Oficial do StackGres](https://stackgres.github.io/)
 - [Repositório Helm do StackGres](https://github.com/stackgres/charts)
 
-# 5. Próximos Passos
+# 4. Próximos Passos
 
 A próxima etapa é explorar a configuração do GitOps com o FluxCD. Consulte a próxima seção para mais detalhes.
 
