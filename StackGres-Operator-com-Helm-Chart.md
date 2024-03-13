@@ -42,11 +42,11 @@ A saída deve mostrar os pods relacionados ao StackGres Operator, indicando que 
 
 # 2. Configuração do values.yaml para o StackGres
 
-##2.1 Criação do Arquivo values.yaml
+## 2.1 Criação do Arquivo values.yaml
 
 Crie um arquivo `stackgres.values.yaml` para personalizar as configurações do StackGres.
 
-##2.2 Aplicação das Configurações Personalizadas
+## 2.2 Aplicação das Configurações Personalizadas
 
 Ao instalar o StackGres Operator, utilize o arquivo `values.yaml` personalizado:
 
