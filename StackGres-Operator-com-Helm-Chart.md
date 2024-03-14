@@ -10,37 +10,36 @@ Antes de começar a instalação do StackGres Operator, certifique-se de que o a
 
 ## 1.2 Instalação do StackGres Operator
 
-* Instale o StackGres Operator usando Helm:
+* Adicione o stackgres-charts no repositório
+
+  `helm repo add stackgres-charts https://stackgres.io/downloads/stackgres-k8s/stackgres/helm/`
+
+* Criação do Arquivo values.yaml
+
+   Crie um arquivo `stackgres.values.yaml` para personalizar as configurações do StackGres.
    
-  `helm install --create-namespace --namespace stackgres stackgres-operator --set-string adminui.service.type=LoadBalancer https://stackgres.io/downloads/stackgres-k8s/stackgres/latest/helm/stackgres-operator.tgz`
+* Executar o comando de instalação do stackgres
+
+  `export KUBECONFIG=/etc/rancher/k3s/k3s.yaml`
+
+  `helm install stackgres-operator stackgres-charts/stackgres-operator -f stackgres.values.yaml`
 
 * Verificação do StackGres Operator
 
 Após a instalação, verifique se o StackGres Operator está em execução corretamente:
 
 
-`kubectl get pods -n stackgres -l group=stackgres.io`
-
+  `kubectl get pods -n stackgres -l group=stackgres.io`
 
 A saída deve mostrar os pods relacionados ao StackGres Operator, indicando que a instalação foi bem-sucedida.
 
-# 2. Configuração do values.yaml para o StackGres
+# . Configuração do values.yaml para o StackGres
 
-## 2.1 Criação do Arquivo values.yaml
-
-Crie um arquivo `stackgres.values.yaml` para personalizar as configurações do StackGres.
-
-## 2.2 Aplicação das Configurações Personalizadas
-
-Ao instalar o StackGres Operator, utilize o arquivo `values.yaml` personalizado:
-
-helm install stackgres-operator stackgres/stackgres-operator -f path/to/stackgres.values.yaml
-
-# 3. Recursos Adicionais
+# 2. Recursos Adicionais
 
 - [Documentação Oficial do StackGres](https://stackgres.github.io/)
 - [Repositório Helm do StackGres](https://github.com/stackgres/charts)
 
-# 4. Próximos Passos
+# 3. Próximos Passos
 
 A próxima etapa é explorar a configuração do GitOps com o FluxCD. Consulte a próxima seção para mais detalhes.
