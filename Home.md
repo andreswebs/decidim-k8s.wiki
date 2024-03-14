@@ -6,10 +6,6 @@ O principal objetivo deste projeto é estabelecer uma configuração eficiente p
 
 No que diz respeito à nuvem, visamos integrar o Decidim em um ambiente escalável. Para isso, consideramos ferramentas como Dragonfly, um banco de dados moderno que substitui o Redis, e o StackGres, uma solução PostgreSQL. O diferencial dessas tecnologias reside em seu caráter open-source e na disponibilidade de um operador Kubernetes integrado.
 
-
-Ql, mas o que diferencia essas tecnologias das demais no mercado é seu status opensource e sua característica de possuir um operador em kubernetes. 
-
-
 # Estrutura da Documentação
 
 Esta documentação está dividida em várias seções para facilitar a compreensão e a navegação. Cada seção aborda um passo específico no processo de implementação:
