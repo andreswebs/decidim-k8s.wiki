@@ -33,8 +33,6 @@ Após a instalação, verifique se o StackGres Operator está em execução corr
 
 A saída deve mostrar os pods relacionados ao StackGres Operator, indicando que a instalação foi bem-sucedida.
 
-# . Configuração do values.yaml para o StackGres
-
 # 2. Recursos Adicionais
 
 - [Documentação Oficial do StackGres](https://stackgres.github.io/)
