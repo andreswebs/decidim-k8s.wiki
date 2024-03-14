@@ -7,36 +7,19 @@ Antes de começar a instalação do StackGres Operator, certifique-se de que o a
 - [ ] **kubectl configurado:** Garanta que o kubectl esteja configurado para interagir com o cluster k3s.
 - [ ] **Helm instalado:** [Instruções de instalação do Helm](https://helm.sh/docs/intro/install/).
 
-## 1.2 Adição do Repositório Helm do StackGres
 
-Adicione o repositório Helm do StackGres:
-
-`helm repo add stackgres https://stackgres.github.io/charts/`
-
-`helm repo update`
-
-
-## 1.3 Instalação do StackGres Operator
+## 1.2 Instalação do StackGres Operator
 
 * Instale o StackGres Operator usando Helm:
-
    
-  ` helm install stackgres-operator stackgres/stackgres-operator`
-   
-
-* Aguarde até que o operador seja implantado. Use o seguinte comando para verificar o status:
-
- 
-   `kubectl get deployments -n stackgres-system`
- 
-   Verifique se o número de réplicas é igual ao esperado.
+  `helm install --create-namespace --namespace stackgres stackgres-operator --set-string adminui.service.type=LoadBalancer https://stackgres.io/downloads/stackgres-k8s/stackgres/latest/helm/stackgres-operator.tgz`
 
 * Verificação do StackGres Operator
 
 Após a instalação, verifique se o StackGres Operator está em execução corretamente:
 
 
-`kubectl get pods -n stackgres-system`
+`kubectl get pods -n stackgres-operator`
 
 
 A saída deve mostrar os pods relacionados ao StackGres Operator, indicando que a instalação foi bem-sucedida.
