@@ -26,15 +26,12 @@ Após a instalação, verifique se o Dragonfly Operator está em execução corr
 
 A saída deve mostrar os pods relacionados ao Dragonfly Operator, indicando que a instalação foi bem-sucedida.
 
-# 2. Configurações Adicionais (Opcional)
 
-Se necessário, explique como fazer configurações adicionais no Dragonfly Operator usando a Helm chart. Pode incluir personalizações específicas, ajustes de recursos ou configurações de segurança.
-
-# 3. Recursos Adicionais
+# 2. Recursos Adicionais
 
 - [Documentação Oficial do Dragonfly](https://www.dragonflydb.io/docs/getting-started/kubernetes-operator)
 - [Repositório Helm do Dragonfly](https://github.com/dragonflydb/dragonfly/pkgs/container/dragonfly%2Fhelm%2Fdragonfly)
 
-# 4. Próximos Passos
+# 3. Próximos Passos
 
 O próximo passo é aplicar os mesmos princípios à instalação do StackGres Operator usando a Helm chart. Consulte a próxima seção para detalhes adicionais.
