@@ -15,15 +15,6 @@
    `export KUBECONFIG=/etc/rancher/k3s/k3s.yaml`
 
    ` helm upgrade --install dragonfly oci://ghcr.io/dragonflydb/dragonfly/helm/dragonfly --version $VERSION`
-    
-
-* Aguarde até que o operador seja implantado. Use o seguinte comando para verificar o status:
-
-   
-   `kubectl get deployments -n dragonfly-system`
-   
-
-   Verifique se o número de réplicas é igual ao esperado.
 
 ## 1.3 Verificação do Dragonfly Operator
 
