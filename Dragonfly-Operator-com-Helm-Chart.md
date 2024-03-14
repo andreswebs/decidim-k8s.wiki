@@ -8,18 +8,13 @@
 
 
 ## 1.2 Instalação do Dragonfly Operator
-
-* Adicione o repositório Helm do Dragonfly:
-
-    
-   `` helm repo add dragonfly https://charts.dragonflydb.io``
-    ``helm repo update``
     
 
 * Instale o Dragonfly Operator usando Helm:
 
-  
-   ` helm install dragonfly-operator dragonfly/dragonfly-operator`
+   `export KUBECONFIG=/etc/rancher/k3s/k3s.yaml`
+
+   ` helm upgrade --install dragonfly oci://ghcr.io/dragonflydb/dragonfly/helm/dragonfly --version $VERSION`
     
 
 * Aguarde até que o operador seja implantado. Use o seguinte comando para verificar o status:
@@ -35,7 +30,7 @@
 Após a instalação, verifique se o Dragonfly Operator está em execução corretamente:
 
 
-  `kubectl get pods -n dragonfly-system`
+  `kubectl get pods -n default`
 
 
 A saída deve mostrar os pods relacionados ao Dragonfly Operator, indicando que a instalação foi bem-sucedida.
