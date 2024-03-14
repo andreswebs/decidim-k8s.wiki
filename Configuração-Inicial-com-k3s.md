@@ -16,19 +16,15 @@
 
 A saída deve mostrar um nó em execução, indicando que o k3s foi instalado com sucesso.
 
-# 2. Documentação do Progresso
-
-Ao longo do projeto, documente as configurações e experimentos realizados com o k3s. Inclua detalhes sobre como criar namespaces, implantar aplicativos de teste e qualquer ajuste necessário para otimizar o ambiente local.
-
-# 3. Pontos Importantes
+# 2. Pontos Importantes
 
 * Durante o desenvolvimento, é útil explorar as funcionalidades do k3s, como a capacidade de executar em sistemas com recursos limitados.
 * Considere a criação de scripts ou automações para facilitar a replicação do ambiente em diferentes máquinas.
 
-# 4. Recursos Adicionais
+# 3. Recursos Adicionais
 
 * Documentação Oficial do k3s: https://docs.k3s.io/quick-start
 
-# 5. Próximos Passos
+# 4. Próximos Passos
 
 Com o k3s configurado, o próximo passo é explorar a instalação do Dragonfly Operator usando a Helm chart. Consulte a próxima seção para mais detalhes.
