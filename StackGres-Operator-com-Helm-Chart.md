@@ -22,7 +22,7 @@ Antes de começar a instalação do StackGres Operator, certifique-se de que o a
 
   `export KUBECONFIG=/etc/rancher/k3s/k3s.yaml`
 
-  `helm install stackgres-operator stackgres-charts/stackgres-operator -f stackgres.values.yaml`
+  `helm install --create-namespace --namespace stackgres-system  stackgres-operator stackgres-charts/stackgres-operator -f stackgres.values.yaml`
 
 ## 1.3 Verificação do StackGres Operator
 
