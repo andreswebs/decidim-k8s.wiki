@@ -9,6 +9,9 @@
 
 ## 1.2 Instalação do Dragonfly Operator
     
+* Criação do Arquivo dragonfly.values.yaml
+
+   Crie um arquivo dragonfly.values.yamlpara personalizar as configurações do dragonfly.
 
 * Instale o Dragonfly Operator usando Helm:
 
