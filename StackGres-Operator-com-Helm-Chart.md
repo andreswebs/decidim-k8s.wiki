@@ -24,7 +24,7 @@ Antes de começar a instalação do StackGres Operator, certifique-se de que o a
 
   `helm install stackgres-operator stackgres-charts/stackgres-operator -f stackgres.values.yaml`
 
-* Verificação do StackGres Operator
+## 1.3 Verificação do StackGres Operator
 
 Após a instalação, verifique se o StackGres Operator está em execução corretamente:
 
