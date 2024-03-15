@@ -28,7 +28,7 @@
 Após a instalação, verifique se o Dragonfly Operator está em execução corretamente:
 
 
-  `kubectl get pods -n default`
+  `kubectl get pods -n dragonfly-system`
 
 
 A saída deve mostrar os pods relacionados ao Dragonfly Operator, indicando que a instalação foi bem-sucedida.
