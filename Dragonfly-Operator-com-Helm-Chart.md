@@ -19,7 +19,7 @@
 
    `VERSION=v1.15.0`
 
-   `helm upgrade -f /home/vagrant/values.yaml --install dragonfly oci://ghcr.io/dragonflydb/dragonfly/helm/dragonfly --version $VERSION`
+   `helm upgrade -f /home/vagrant/dragonfly.values.yaml --install dragonfly oci://ghcr.io/dragonflydb/dragonfly/helm/dragonfly --version $VERSION`
 
 ## 1.3 Verificação do Dragonfly Operator
 
