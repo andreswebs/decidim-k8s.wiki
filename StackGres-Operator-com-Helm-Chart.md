@@ -16,13 +16,15 @@ Antes de começar a instalação do StackGres Operator, certifique-se de que o a
 
 * Criação do Arquivo values.yaml
 
-   Crie um arquivo `stackgres.values.yaml` para personalizar as configurações do StackGres.
+   Crie um arquivo `stackgres.values.yaml` para personalizar as configurações do StackGres referente ao PostgreSQL.
    
 * Executar o comando de instalação do stackgres
 
   `export KUBECONFIG=/etc/rancher/k3s/k3s.yaml`
 
-  `helm install --create-namespace --namespace stackgres-system  stackgres-operator stackgres-charts/stackgres-operator -f stackgres.values.yaml`
+  `helm install --create-namespace --namespace stackgres-system  stackgres-operator stackgres-charts/stackgres-operator`
+  
+  `kubectl create -f stackgres.values.yaml --namespace stackgres-system`
 
 ## 1.3 Verificação do StackGres Operator
 
@@ -32,6 +34,25 @@ Após a instalação, verifique se o StackGres Operator está em execução corr
   `kubectl get pods -n stackgres-system`
 
 A saída deve mostrar os pods relacionados ao StackGres Operator, indicando que a instalação foi bem-sucedida.
+
+## 1.4 Acessando o Banco de dados PostgreSQL do StackGres
+
+ `kubectl exec -ti "$(kubectl get pod --selector app=StackGresCluster,stackgres.io/cluster=true,role=master -o name)" -c postgres-util -- psql`
+
+## 1.5 Crie seu banco de dados com seu usuário e senha;
+
+  EXEMPLO:
+  
+
+    `CREATE DATABASE decidim;`
+
+    `CREATE USER usuariododecidim WITH PASSWORD 'senhadodecidim';`
+
+    `GRANT ALL PRIVILEGES ON DATABASE decidim TO usuariododecidim;`
+
+    `GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO usuariododecidim;`
+
+    `ALTER DATABASE decidim OWNER TO usuariododecidim;`
 
 # 2. Recursos Adicionais
 
