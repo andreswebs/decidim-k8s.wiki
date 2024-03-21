@@ -43,15 +43,15 @@ A saída deve mostrar os pods relacionados ao StackGres Operator, indicando que 
 
   EXEMPLO:
   
-    `CREATE DATABASE decidim;`
+    CREATE DATABASE decidim;
 
-    `CREATE USER usuariododecidim WITH PASSWORD 'senhadodecidim';`
+    CREATE USER usuariododecidim WITH PASSWORD 'senhadodecidim';
 
-    `GRANT ALL PRIVILEGES ON DATABASE decidim TO usuariododecidim;`
+    GRANT ALL PRIVILEGES ON DATABASE decidim TO usuariododecidim;
 
-    `GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO usuariododecidim;`
+    GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO usuariododecidim;
 
-    `ALTER DATABASE decidim OWNER TO usuariododecidim;`
+    ALTER DATABASE decidim OWNER TO usuariododecidim;
     
     
 ## 1.6 Abrindo o banco de dados que foi configurado para o decidim:
