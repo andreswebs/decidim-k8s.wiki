@@ -39,11 +39,10 @@ A saída deve mostrar os pods relacionados ao StackGres Operator, indicando que 
 
  `kubectl exec -ti "$(kubectl get pod --selector app=StackGresCluster,stackgres.io/cluster=true,role=master -o name)" -c postgres-util -- psql`
 
-## 1.5 Crie seu banco de dados com seu usuário e senha;
+## 1.5 Ao acessar o PostgreSQL crie seu banco de dados com seu usuário e senha;
 
   EXEMPLO:
   
-
     `CREATE DATABASE decidim;`
 
     `CREATE USER usuariododecidim WITH PASSWORD 'senhadodecidim';`
@@ -53,6 +52,13 @@ A saída deve mostrar os pods relacionados ao StackGres Operator, indicando que 
     `GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO usuariododecidim;`
 
     `ALTER DATABASE decidim OWNER TO usuariododecidim;`
+    
+    
+## 1.6 Abrindo o banco de dados que foi configurado para o decidim:
+
+    `kubectl exec -ti "$(kubectl get pod --selector app=StackGresCluster,stackgres.io/cluster=true,role=master -o name)" -c postgres-util -- psql -U usuariododecidim -d decidim`
+
+
 
 # 2. Recursos Adicionais
 
