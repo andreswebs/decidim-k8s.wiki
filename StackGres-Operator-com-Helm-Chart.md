@@ -56,7 +56,7 @@ A saída deve mostrar os pods relacionados ao StackGres Operator, indicando que 
     
 ## 1.6 Abrindo o banco de dados que foi configurado para o decidim:
 
-    `kubectl exec -ti "$(kubectl get pod --selector app=StackGresCluster,stackgres.io/cluster=true,role=master -o name)" -c postgres-util -- psql -U usuariododecidim -d decidim`
+    kubectl exec -ti "$(kubectl get pod --selector app=StackGresCluster,stackgres.io/cluster=true,role=master -o name)" -c postgres-util -- psql -U usuariododecidim -d decidim
 
 
 
