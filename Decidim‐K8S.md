@@ -41,7 +41,9 @@ Este arquivo define um Ingress chamado decidim-ingress que direciona o tráfego 
 Depois de criar os arquivos YAML para o Deployment, Service e Ingress, você precisará aplicá-los ao seu cluster Kubernetes usando o comando kubectl apply -f <nome-do-arquivo>.yaml. 
 
 `kubectl apply -f decidim-deployment.yaml`
+
 `kubectl apply -f decidim-service.yaml`
+
 `kubectl apply -f decidim-ingress.yaml`
 
 ## 4. Atualizar o Decidim
