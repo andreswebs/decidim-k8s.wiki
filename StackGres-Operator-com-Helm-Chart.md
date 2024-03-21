@@ -29,7 +29,7 @@ Antes de começar a instalação do StackGres Operator, certifique-se de que o a
 Após a instalação, verifique se o StackGres Operator está em execução corretamente:
 
 
-  `kubectl get pods -n stackgres`
+  `kubectl get pods -n stackgres-system`
 
 A saída deve mostrar os pods relacionados ao StackGres Operator, indicando que a instalação foi bem-sucedida.
 
