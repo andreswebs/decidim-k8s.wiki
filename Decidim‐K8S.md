@@ -28,13 +28,9 @@ A integração do Decidim com o Kubernetes oferece uma solução poderosa e esca
 
 O Deployment é responsável por gerenciar o ciclo de vida de suas aplicações, garantindo que o número desejado de réplicas esteja sempre em execução. Para o Decidim, você precisará criar um arquivo YAML que defina o Deployment. 
 
-Este arquivo define um Deployment chamado decidim-deployment que gerencia 3 réplicas do contêiner decidim/decidim:latest, escutando na porta 80.
-
 ## 2. Criar o Manifest do Service
 
 O Service é responsável por expor sua aplicação para o tráfego de rede. Você precisará criar um arquivo YAML para definir o Service. 
-
-Este arquivo define um Ingress chamado decidim-ingress que direciona o tráfego para decidim.example.com para o serviço decidim-service na porta 80.
 
 ## 3. Aplicar os Manifests
 
