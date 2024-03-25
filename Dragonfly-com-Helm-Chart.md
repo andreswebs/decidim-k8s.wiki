@@ -23,7 +23,7 @@
    
    `helm install --create-namespace --namespace dragonfly-system dragonfly dragonfly/dragonfly -f dragonfly.values.yaml`
 
-## 1.3 Verificação do Dragonfly Operator
+## 1.3 Verificação do Dragonfly 
 
 Após a instalação, verifique se o Dragonfly Operator está em execução corretamente:
 
