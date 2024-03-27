@@ -42,6 +42,15 @@ Depois de criar os arquivos YAML para o Deployment, Service e Ingress, você pre
 
 `kubectl apply -f decidim-ingress.yaml`
 
+## 4. Comandos para deletar os recursos adicionados para o Decidim:
+
+`kubectl delete deployment decidim-deployment`
+
+`kubectl delete svc decidim-service`
+
+`kubectl delete ingress decidim-ingress`
+
+
 ## 4. Atualizar o Decidim
 
 Para refletir mudanças no UI do Decidim imediatamente, você precisará atualizar a imagem do contêiner no Deployment. Por exemplo, se você fez uma mudança no UI e criou uma nova imagem decidim/decidim:v2, você pode atualizar o Deployment com o seguinte comando:
