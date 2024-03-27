@@ -59,12 +59,17 @@ A saída deve mostrar os pods relacionados ao StackGres Operator, indicando que 
 
     kubectl exec -ti "$(kubectl get pod --selector app=StackGresCluster,stackgres.io/cluster=true,role=master -o name)" -c postgres-util -- psql -U usuariododecidim -d decidim
 
+## 1.7 Desinstalar os recursos do Stackgres adicionados:
+
+  `helm repo remove stackgres-charts`
+  `helm uninstall --namespace stackgres-system stackgres-operator`
+  `kubectl delete sgclusters.stackgres.io postgresql --namespace stackgres-system`
 
 
 # 2. Recursos Adicionais
 
-- [Documentação Oficial do StackGres](https://stackgres.github.io/)
-- [Repositório Helm do StackGres](https://github.com/stackgres/charts)
+- [Documentação Oficial do StackGres](https://stackgres.io/)
+- [Repositório Helm do StackGres](https://github.com/krishanmarco/stackgres/blob/main/README.md)
 
 # 3. Próximos Passos
 
