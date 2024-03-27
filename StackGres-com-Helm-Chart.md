@@ -62,7 +62,9 @@ A saída deve mostrar os pods relacionados ao StackGres Operator, indicando que 
 ## 1.7 Desinstalar os recursos do Stackgres adicionados:
 
   `helm repo remove stackgres-charts`
+
   `helm uninstall --namespace stackgres-system stackgres-operator`
+
   `kubectl delete sgclusters.stackgres.io postgresql --namespace stackgres-system`
 
 
