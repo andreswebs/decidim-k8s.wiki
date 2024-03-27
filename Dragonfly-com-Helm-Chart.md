@@ -33,6 +33,11 @@ Após a instalação, verifique se o Dragonfly Operator está em execução corr
 
 A saída deve mostrar os pods relacionados ao Dragonfly Operator, indicando que a instalação foi bem-sucedida.
 
+## 1.4 Desinstalar os recursos do Dragonfly adicionados:
+
+  `helm repo remove dragonfly`
+
+  `helm uninstall --namespace dragonfly-system dragonfly`
 
 # 2. Recursos Adicionais
 
