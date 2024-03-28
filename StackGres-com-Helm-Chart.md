@@ -40,7 +40,7 @@ A saída deve mostrar os pods relacionados ao StackGres Operator, indicando que 
 
 ## 1.4 Acessando o Banco de dados PostgreSQL do StackGres
 
- `kubectl exec -ti "$(kubectl get pod --selector app=StackGresCluster,stackgres.io/cluster=true,role=master -o name)" -c postgres-util -- psql`
+  `kubectl exec -ti postgresql-0 -n stackgres-system -c postgres-util -- psql`
 
 ## 1.5 Ao acessar o PostgreSQL crie seu banco de dados com seu usuário e senha;
 
@@ -56,13 +56,8 @@ A saída deve mostrar os pods relacionados ao StackGres Operator, indicando que 
 
     ALTER DATABASE decidim OWNER TO usuariododecidim;
     
-    
-## 1.6 Abrindo o banco de dados que foi configurado para o decidim:
 
-  `kubectl exec -ti postgresql-0 -n stackgres-system -c postgres-util -- psql`
-
-
-## 1.7 Desinstalar os recursos do Stackgres adicionados:
+## 1.6 Desinstalar os recursos do Stackgres adicionados:
 
   `helm repo remove stackgres-charts`
 
