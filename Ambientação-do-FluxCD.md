@@ -61,10 +61,10 @@ Antes de configurar o FluxCD, é importante gerar uma chave de implantação par
 Para instalar o FluxCD usando o Chocolatey, execute o seguinte comando no PowerShell ou no prompt de comando como administrador:
 
 ```powershell
-choco install flux-cli
+choco install flux
 ```
 
-Este comando instala a CLI do FluxCD em sua máquina.
+Este comando instala o FluxCD em sua máquina
 
 #### 2. Verificar a Instalação
 
@@ -76,15 +76,9 @@ flux check
 
 Este comando verifica se o FluxCD está instalado corretamente e se pode se comunicar com o cluster Kubernetes.
 
-### Passo 5: Configurar o FluxCD
+### Passo 5: Configurar o FluxCD para o Usar o Repositório:
 
-Para configurar o FluxCD, você precisa criar um repositório Git que conterá os manifestos do Kubernetes que o FluxCD irá gerenciar. Este repositório pode ser privado ou público, dependendo de suas necessidades.
-
-1. **Criar um Repositório Git**: Se você ainda não criou um repositório Git, crie um novo repositório Git em sua plataforma de escolha (GitHub, GitLab, Bitbucket, etc.).
-
-2. **Inicializar o Repositório com Manifestos de Exemplo**: Clone o repositório e inicialize-o com alguns manifestos de exemplo para começar.
-
-3. **Configurar o FluxCD para Usar o Repositório**: Use o comando `flux bootstrap` para configurar o FluxCD para usar o repositório Git que você acabou de criar.
+Use o comando `flux bootstrap` para configurar o FluxCD para usar o repositório Git que você acabou de criar.
 
    ```bash
    flux bootstrap git \
@@ -103,7 +97,7 @@ Após a configuração, você pode verificar se o FluxCD está gerenciando corre
 flux get kustomizations
 ```
 
-Este comando lista todas as kustomizações (configurações de gerenciamento de manifestos) que o FluxCD está gerenciando.
+Este comando lista todas as customizações (configurações de gerenciamento de manifestos) que o FluxCD está gerenciando.
 
 ## Conclusão
 
