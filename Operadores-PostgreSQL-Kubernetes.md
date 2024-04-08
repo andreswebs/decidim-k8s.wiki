@@ -2,7 +2,6 @@ Esta página lista vários projetos de operadores PostgreSQL para Kubernetes.
 
 | Nome do Projeto | Descrição | Página Oficial | Repositório Git |
 |-----------------|-----------|----------------|-----------------|
-| PostgreSQL Operator | Um operador Kubernetes para PostgreSQL. | [Página Oficial](https://github.com/CrunchyData/postgres-operator) | [Repositório Git](https://github.com/CrunchyData/postgres-operator) |
 | Crunchy Data PostgreSQL Operator | Um operador Kubernetes para PostgreSQL da Crunchy Data. | [Página Oficial](https://www.crunchydata.com/products/crunchy-postgresql-operator/) | [Repositório Git](https://github.com/CrunchyData/postgres-operator) |
 | Zalando Postgres Operator | Um operador Kubernetes para PostgreSQL focado em alta disponibilidade e escalabilidade. | [Página Oficial](https://opensource.zalando.com/postgres-operator/) | [Repositório Git](https://github.com/zalando/postgres-operator) |
 | KubeDB PostgreSQL | Um operador Kubernetes para PostgreSQL que oferece recursos avançados de gerenciamento de banco de dados. | [Página Oficial](https://kubedb.com/docs/latest/postgres/) | [Repositório Git](https://github.com/the-redback/kubedb-postgres) |
