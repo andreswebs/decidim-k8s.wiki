@@ -12,6 +12,7 @@
 
 
 `helm repo add vmware-tanzu https://vmware-tanzu.github.io/helm-charts`
+
 `helm install velero vmware-tanzu/velero --namespace velero --create-namespace`
 
 
@@ -31,7 +32,9 @@ Em seguida, configure o Backblaze B2 como o local de armazenamento de backup par
 O arquivo credentials-velero deve ter o seguinte formato
 
 `[default]`
+
 `aws_access_key_id=ACCOUNT_ID`
+
 `aws_secret_access_key=APPLICATION_KEY`
 
 ## 3. Fazer backup do cluster
