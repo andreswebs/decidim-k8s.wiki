@@ -20,7 +20,7 @@
 
 Em seguida, configure o Backblaze B2 como o local de armazenamento de backup para o Velero. Substitua BUCKET_NAME, ACCOUNT_ID e APPLICATION_KEY pelos valores apropriados de sua conta Backblaze B2:
 
-`velero install \`
+`velero install \
     --provider velero.io/b2 \
     --plugins velero/velero-plugin-for-aws:v1.2.1 \
     --bucket BUCKET_NAME \
