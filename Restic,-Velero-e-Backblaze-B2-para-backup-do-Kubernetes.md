@@ -25,7 +25,7 @@ Em seguida, configure o Backblaze B2 como o local de armazenamento de backup par
     `--plugins velero/velero-plugin-for-aws:v1.2.1 \`
     `--bucket BUCKET_NAME \`
     `--backup-location-config region=region,s3ForcePathStyle="true",s3Url=urlendpoint \`
-    `--use-restic \`
+    `--uploader-type restic \`
     `--secret-file ./credentials-velero`
 
 
